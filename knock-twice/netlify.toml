@@ -1,0 +1,11 @@
+# Netlify settings for the Knock Twice site.
+# In Netlify, set "Base directory" to: knock-twice
+# Netlify detects Next.js automatically and runs the API route as a function.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Keeps the site out of Google until launch. Change to "production" only for the real launch.
+  SITE_MODE = "preview"
